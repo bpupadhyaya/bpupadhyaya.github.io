@@ -1934,5 +1934,28 @@
     "supportHref": "app-support-snug.html",
     "privacyHref": "privacy-snug.html",
     "date": "2026-10-27"
+  },
+  {
+    "slug": "pickupsticksdeluxe",
+    "title": "Mikado Salon: Pick-up Sticks",
+    "bannerAlt": "Mikado Salon: Pick-up Sticks",
+    "banner": "assets/games/pick-up-sticks-deluxe-banner.jpg",
+    "icon": "assets/games/pick-up-sticks-deluxe-icon.png",
+    "meta": "Dexterity · iOS & Android",
+    "description": "A calm game of steady hands. Lift lacquered sticks from a 3D pile one at a time without moving the others, across thirty tables and five stick sets, or duel a computer hand. Works offline. Free to play with ads.",
+    "version": "1.0.2",
+    "status": "live",
+    "stores": {
+      "appStore": {
+        "status": "live",
+        "url": "https://apps.apple.com/us/app/mikado-salon-pick-up-sticks/id6829062708"
+      },
+      "googlePlay": {
+        "status": "soon"
+      }
+    },
+    "supportHref": "app-support-pickupsticksdeluxe.html",
+    "privacyHref": "privacy-pickupsticksdeluxe.html",
+    "date": "2026-12-05"
   }
 ]
