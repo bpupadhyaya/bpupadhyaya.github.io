@@ -2163,6 +2163,10 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/stitch-and-thread-of-the-world/",
-  "countryCount": 6
+  "countryCount": 6,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/stitch-thread-of-the-world/id6829064958"
+  }
  }
 ]
