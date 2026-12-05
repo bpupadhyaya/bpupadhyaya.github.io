@@ -487,7 +487,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/hand-drums-of-the-world/",
-  "countryCount": 6
+  "countryCount": 6,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/hand-drums-of-the-world/id6829060221"
+  }
  },
  {
   "bucket": "woodcraft-and-metal-of-the-world",
@@ -579,7 +583,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/woodcraft-and-metal-of-the-world/",
-  "countryCount": 12
+  "countryCount": 12,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/woodcraft-metal-of-the-world/id6829063089"
+  }
  },
  {
   "bucket": "asian-and-island-percussion",
@@ -659,7 +667,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/asian-and-island-percussion/",
-  "countryCount": 9
+  "countryCount": 9,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/asian-island-percussion/id6829059762"
+  }
  },
  {
   "bucket": "folk-dance-of-the-world",
@@ -745,7 +757,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/folk-dance-of-the-world/",
-  "countryCount": 14
+  "countryCount": 14,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/folk-dance-of-the-world/id6829063946"
+  }
  },
  {
   "bucket": "folk-strings-of-the-world",
@@ -795,7 +811,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/folk-strings-of-the-world/",
-  "countryCount": 11
+  "countryCount": 11,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/folk-strings-of-the-world/id6829061881"
+  }
  },
  {
   "bucket": "asian-lutes-of-the-world",
@@ -851,7 +871,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/asian-lutes-of-the-world/",
-  "countryCount": 5
+  "countryCount": 5,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/asian-lutes-of-the-world/id6829059532"
+  }
  },
  {
   "bucket": "bells-and-log-drums",
@@ -901,7 +925,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/bells-and-log-drums/",
-  "countryCount": 3
+  "countryCount": 3,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/bells-log-drums/id6829059284"
+  }
  },
  {
   "bucket": "clay-and-kiln-of-the-world",
@@ -1199,7 +1227,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/handmade-paper-of-the-world/",
-  "countryCount": 6
+  "countryCount": 6,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/handmade-paper-of-the-world/id6829064949"
+  }
  },
  {
   "bucket": "horns-and-flutes-of-the-world",
@@ -1323,7 +1355,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/island-weaving-of-the-world/",
-  "countryCount": 5
+  "countryCount": 5,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/island-weaving-of-the-world/id6829064561"
+  }
  },
  {
   "bucket": "jewels-and-glass-of-the-world",
@@ -1471,7 +1507,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/looms-and-bands-of-the-world/",
-  "countryCount": 18
+  "countryCount": 18,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/looms-bands-of-the-world/id6829065877"
+  }
  },
  {
   "bucket": "lyres-of-the-world",
@@ -1521,7 +1561,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/lyres-of-the-world/",
-  "countryCount": 4
+  "countryCount": 4,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/lyres-of-the-world/id6829064987"
+  }
  },
  {
   "bucket": "mallet-music-of-the-world",
@@ -1559,7 +1603,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/mallet-music-of-the-world/",
-  "countryCount": 4
+  "countryCount": 4,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/mallet-music-of-the-world/id6829064857"
+  }
  },
  {
   "bucket": "mats-and-wicker-of-the-world",
@@ -1621,7 +1669,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/mats-and-wicker-of-the-world/",
-  "countryCount": 6
+  "countryCount": 6,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/mats-wicker-of-the-world/id6829062965"
+  }
  },
  {
   "bucket": "needlework-of-the-world",
@@ -1857,7 +1909,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/rattles-and-thumb-pianos/",
-  "countryCount": 8
+  "countryCount": 8,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/rattles-thumb-pianos/id6829062943"
+  }
  },
  {
   "bucket": "reeds-and-pipes-of-the-world",
@@ -1925,7 +1981,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/reeds-and-pipes-of-the-world/",
-  "countryCount": 7
+  "countryCount": 7,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/reeds-pipes-of-the-world/id6829060304"
+  }
  },
  {
   "bucket": "sails-and-canoes-of-the-world",
@@ -1981,7 +2041,11 @@
   ],
   "version": "1.0.0",
   "appsPath": "apps/sails-and-canoes-of-the-world/",
-  "countryCount": 7
+  "countryCount": 7,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/sails-canoes-of-the-world/id6829066166"
+  }
  },
  {
   "bucket": "saris-and-shawls-of-the-world",

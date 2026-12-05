@@ -61,19 +61,22 @@ function card(b) {
     : `<a class="store-btn" href="${hubIndex}" target="_blank" rel="noopener">Explore World Heritage Games &#8599;</a>`;
   const names = b.games.map((g) => g.name).join(' ');  // full names (with the parenthetical) stay searchable
   const n = b.games.length;
+  const ios = b.ios && b.ios.status === 'live' && b.ios.url;
   return `    <article class="whg-hero" id="bucket-${esc(b.short)}" data-search="${esc(`${b.name} ${names} google play android game world heritage`)}">
         <div class="whg-copy">
             <div class="whg-brand"><img src="assets/games/whg-emblem.png" alt="" width="52" height="52"><span><b>WORLD HERITAGE GAMES</b><i>An atlas of play</i></span></div>
             <h3 class="whg-title"><img class="whg-appicon" src="assets/games/whg-${esc(b.short)}-icon.png" alt="" width="72" height="72"><span class="whg-t3d">${esc(b.name)}</span></h3>
             <div class="whg-sub">${esc(b.sub)}</div>
-            <div class="whg-meta">Free to play with ads &middot; Works offline &middot; Android</div>
+            <div class="whg-meta">Free to play with ads &middot; Works offline &middot; ${ios ? 'iPhone, iPad &amp; Android' : 'Android'}</div>
             <div class="af-actions whg-actions">
+                ${ios ? `<a class="store-btn primary" href="${esc(b.ios.url)}" target="_blank" rel="noopener">Download on the App Store &#8599;</a>` : ''}
                 ${b.status === 'live' ? `<a class="store-btn primary" href="${PLAY}${esc(b.package)}" target="_blank" rel="noopener">Get it on Google Play &#8599;</a>` : `<span class="store-btn review" aria-label="Google Play: ${b.status === 'in-review' ? 'in review' : 'coming soon'}"><small>${statusWord(b.status)}</small>Google Play</span>`}
                 ${play}
             </div>
             <p class="whg-text">${esc(b.text)}</p>
             <ul class="whg-instr" aria-label="The ${n} games">${items}</ul>
             <div class="af-status">
+                ${ios ? '<span><b>iOS</b> v1.1.0 &middot; Live on the App Store</span>' : ''}
                 <span><b>Android</b> v${esc(b.version)} &middot; ${statusWord(b.status)} Google Play</span>
             </div>
             <div class="af-links">
