@@ -8,7 +8,7 @@
 //                                                      store the result in data/whg-buckets.links.json, then regenerate.
 // A link is only emitted when its URL is known to return 200 (so cards never point at a 404). Until a bucket's own page
 // is live on the WHG site, its buttons point at the live apps index; run --refresh-links after that site is published.
-// Statuses: "live" (needs package), "in-review" or "soon" (Google Play only; the buckets are not on the App Store). No dependencies (Node 18+).
+// Statuses: "live" (needs package), "in-review" or "soon" (Google Play); the App Store link and version come from "ios". No dependencies (Node 18+).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -76,7 +76,7 @@ function card(b) {
             <p class="whg-text">${esc(b.text)}</p>
             <ul class="whg-instr" aria-label="The ${n} games">${items}</ul>
             <div class="af-status">
-                ${ios ? '<span><b>iOS</b> v1.1.0 &middot; Live on the App Store</span>' : ''}
+                ${ios ? `<span><b>iOS</b> v${esc(b.ios.version || '1.1.0')} &middot; Live on the App Store</span>` : ''}
                 <span><b>Android</b> v${esc(b.version)} &middot; ${statusWord(b.status)} Google Play</span>
             </div>
             <div class="af-links">

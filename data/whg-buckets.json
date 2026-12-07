@@ -2116,7 +2116,7 @@
   "package": "com.equalinformation.whg.stitchandthreadoftheworld",
   "name": "Stitch & Thread of the World",
   "sub": "Seven European embroidery and thread-work traditions. Six countries. One atlas of play.",
-  "text": "Each one has a short note on where it comes from and how it is played in the real world. You can count threads, choose silks, wools and cottons and stitch each traditional pattern onto the cloth, from long wool flames to quill, lace and white-on-white work, learn by watching a demonstration, and read the rules at any time. Every game is free to play, with ads. One optional in-app purchase removes the ads in all of them for good. No subscription.",
+  "text": "Each one has a short note on where it comes from and how it is played in the real world. You can count threads, choose silks, wools and cottons and stitch each traditional pattern onto the cloth, from long wool flames to quill, lace and white-on-white work, learn by watching a demonstration, and read the rules at any time. Every game is free to play. An optional monthly subscription is available for each game.",
   "games": [
    {
     "slug": "bargello",
@@ -2166,7 +2166,93 @@
   "countryCount": 6,
   "ios": {
    "status": "live",
-   "url": "https://apps.apple.com/us/app/stitch-thread-of-the-world/id6829064958"
+   "url": "https://apps.apple.com/us/app/stitch-thread-of-the-world/id6829064958",
+   "version": "1.1.1"
+  }
+ },
+ {
+  "bucket": "ball-games-of-the-world",
+  "short": "ball-games",
+  "status": "soon",
+  "package": "com.equalinformation.whg.ballgamesoftheworld",
+  "name": "Ball Games of the World",
+  "sub": "Eleven ball sports and games. Fifteen countries. One atlas of play.",
+  "text": "Each one has a short note on where it comes from and how it is played in the real world. You can aim, throw, kick, strike and shoot the ball, learn by watching a demonstration, and read the rules at any time. Every game is free to play. An optional monthly subscription is available for each game.",
+  "games": [
+   {
+    "slug": "korfball",
+    "name": "Korfball",
+    "icon": "whg-korfball-icon.png",
+    "pagePath": "games/481-korfball/"
+   },
+   {
+    "slug": "netball",
+    "name": "Netball",
+    "icon": "whg-netball-icon.png",
+    "pagePath": "games/447-netball/"
+   },
+   {
+    "slug": "nohejbal",
+    "name": "Nohejbal",
+    "icon": "whg-nohejbal-icon.png",
+    "pagePath": "games/378-nohejbal/"
+   },
+   {
+    "slug": "faustball",
+    "name": "Faustball",
+    "icon": "whg-faustball-icon.png",
+    "pagePath": "games/485-faustball/"
+   },
+   {
+    "slug": "stickball",
+    "name": "Street Stickball",
+    "icon": "whg-stickball-icon.png",
+    "pagePath": "games/477-stickball/"
+   },
+   {
+    "slug": "cuju",
+    "name": "Cuju",
+    "icon": "whg-cuju-icon.png",
+    "pagePath": "games/333-cuju/"
+   },
+   {
+    "slug": "bat-and-trap",
+    "name": "Bat and Trap",
+    "icon": "whg-bat-and-trap-icon.png",
+    "pagePath": "games/405-bat-and-trap/"
+   },
+   {
+    "slug": "croquet",
+    "name": "Croquet",
+    "icon": "whg-croquet-icon.png",
+    "pagePath": "games/81-croquet/"
+   },
+   {
+    "slug": "novuss",
+    "name": "Novuss",
+    "icon": "whg-novuss-icon.png",
+    "pagePath": "games/456-novuss/"
+   },
+   {
+    "slug": "chuiwan",
+    "name": "Chuiwan",
+    "icon": "whg-chuiwan-icon.png",
+    "pagePath": "games/332-chuiwan/"
+   },
+   {
+    "slug": "four-square",
+    "name": "Four Square",
+    "icon": "whg-four-square-icon.png",
+    "pagePath": "games/471-four-square/"
+   }
+  ],
+  "version": "1.0.0",
+  "appsPath": "apps/ball-games-of-the-world/",
+  "countryCount": 15,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/ball-games-of-the-world/id6829059651",
+   "version": "1.1.1"
   }
  }
 ]
