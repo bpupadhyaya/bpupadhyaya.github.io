@@ -820,7 +820,7 @@
  {
   "bucket": "asian-lutes-of-the-world",
   "short": "asian-lutes",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.asianlutesoftheworld",
   "name": "Asian Lutes of the World",
   "sub": "Seven lutes of Asia. Five countries. One atlas of play.",
@@ -1070,7 +1070,7 @@
  {
   "bucket": "folk-dolls-of-the-world",
   "short": "folk-dolls",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.folkdollsoftheworld",
   "name": "Folk Dolls of the World",
   "sub": "Six folk doll and tumbler toy traditions. Three countries. One atlas of play.",
@@ -1120,7 +1120,7 @@
  {
   "bucket": "gongs-and-chimes-of-the-world",
   "short": "gongs-and-chimes",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.gongsandchimesoftheworld",
   "name": "Gongs & Chimes of the World",
   "sub": "Eight games. Six countries. One atlas of play.",
@@ -1236,7 +1236,7 @@
  {
   "bucket": "horns-and-flutes-of-the-world",
   "short": "horns-and-flutes",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.hornsandflutesoftheworld",
   "name": "Horns & Flutes of the World",
   "sub": "Nine horns, trumpets, whistles and flutes. Eight countries. One atlas of play.",
@@ -1304,7 +1304,7 @@
  {
   "bucket": "island-weaving-of-the-world",
   "short": "island-weaving",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.islandweavingoftheworld",
   "name": "Island Weaving of the World",
   "sub": "Seven Pacific weaving and bark-cloth crafts. Five countries. One atlas of play.",
@@ -1414,7 +1414,7 @@
  {
   "bucket": "looms-and-bands-of-the-world",
   "short": "looms-and-bands",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.loomsandbandsoftheworld",
   "name": "Looms & Bands of the World",
   "sub": "Fourteen games. Eighteen countries. One atlas of play.",
@@ -1516,7 +1516,7 @@
  {
   "bucket": "lyres-of-the-world",
   "short": "lyres",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.lyresoftheworld",
   "name": "Lyres of the World",
   "sub": "Six lyres of Africa and the Mediterranean. Four countries. One atlas of play.",
@@ -1570,7 +1570,7 @@
  {
   "bucket": "mallet-music-of-the-world",
   "short": "mallet-music",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.malletmusicoftheworld",
   "name": "Mallet Music of the World",
   "sub": "Four mallet instruments. Four countries. One atlas of play.",
@@ -1612,7 +1612,7 @@
  {
   "bucket": "mats-and-wicker-of-the-world",
   "short": "mats-and-wicker",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.matsandwickeroftheworld",
   "name": "Mats & Wicker of the World",
   "sub": "Eight mat and wicker weaving traditions. Six countries. One atlas of play.",
@@ -1678,7 +1678,7 @@
  {
   "bucket": "needlework-of-the-world",
   "short": "needlework",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.needleworkoftheworld",
   "name": "Needlework of the World",
   "sub": "Six games. One country. One atlas of play.",
@@ -1728,7 +1728,7 @@
  {
   "bucket": "odd-instruments-of-the-world",
   "short": "odd-instruments",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.oddinstrumentsoftheworld",
   "name": "Odd Instruments of the World",
   "sub": "Seven games. Five countries. One atlas of play.",
@@ -1784,7 +1784,7 @@
  {
   "bucket": "painted-surfaces-of-the-world",
   "short": "painted-surfaces",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.paintedsurfacesoftheworld",
   "name": "Painted Surfaces of the World",
   "sub": "Six painted barn, tray, house, bus and window traditions. Five countries. One atlas of play.",
@@ -1834,7 +1834,7 @@
  {
   "bucket": "rattles-and-thumb-pianos",
   "short": "rattles-and-thumb-pianos",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.rattlesandthumbpianos",
   "name": "Rattles & Thumb Pianos",
   "sub": "Eleven rattles, scrapers and thumb pianos. Eight countries. One atlas of play.",
@@ -1918,7 +1918,7 @@
  {
   "bucket": "reeds-and-pipes-of-the-world",
   "short": "reeds-and-pipes",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.reedsandpipesoftheworld",
   "name": "Reeds & Pipes of the World",
   "sub": "Nine shawms and bagpipes. Seven countries. One atlas of play.",
@@ -1990,7 +1990,7 @@
  {
   "bucket": "sails-and-canoes-of-the-world",
   "short": "sails-and-canoes",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.sailsandcanoesoftheworld",
   "name": "Sails & Canoes of the World",
   "sub": "Seven sailing and paddling craft of the world. Seven countries. One atlas of play.",
@@ -2050,7 +2050,7 @@
  {
   "bucket": "saris-and-shawls-of-the-world",
   "short": "saris-and-shawls",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.sarisandshawlsoftheworld",
   "name": "Saris & Shawls of the World",
   "sub": "Eight games. One country. One atlas of play.",
@@ -2112,7 +2112,7 @@
  {
   "bucket": "stitch-and-thread-of-the-world",
   "short": "stitch-and-thread",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.stitchandthreadoftheworld",
   "name": "Stitch & Thread of the World",
   "sub": "Seven European embroidery and thread-work traditions. Six countries. One atlas of play.",
@@ -2173,7 +2173,7 @@
  {
   "bucket": "ball-games-of-the-world",
   "short": "ball-games",
-  "status": "soon",
+  "status": "live",
   "package": "com.equalinformation.whg.ballgamesoftheworld",
   "name": "Ball Games of the World",
   "sub": "Eleven ball sports and games. Fifteen countries. One atlas of play.",

@@ -419,7 +419,7 @@
         "url": "https://apps.apple.com/app/minesweeper-deluxe-3d-logic/id6823714516"
       },
       "googlePlay": {
-        "status": "soon",
+        "status": "live",
         "url": "https://play.google.com/store/apps/details?id=com.equalinformation.minesweeperdeluxe.app"
       }
     },
@@ -524,13 +524,13 @@
     "meta": "Board · Android",
     "description": "The classic game of flipping discs in real-time 3D: two-sided discs that turn over in a rolling wave, rich board materials, eight computer levels with a top level that solves the ending perfectly, lessons, verified puzzles, named openings, a daily challenge and full game review with an evaluation graph. Works offline.",
     "version": "1.0.0",
-    "status": "soon",
+    "status": "live",
     "stores": {
       "appStore": {
         "status": "na"
       },
       "googlePlay": {
-        "status": "soon",
+        "status": "live",
         "url": "https://play.google.com/store/apps/details?id=com.equalinformation.reversideluxe.app"
       }
     },
@@ -558,7 +558,7 @@
         "url": "https://apps.apple.com/app/riverline-xiangqi/id6823714761"
       },
       "googlePlay": {
-        "status": "soon",
+        "status": "live",
         "url": "https://play.google.com/store/apps/details?id=com.equalinformation.xiangqideluxe.app"
       }
     },
@@ -614,7 +614,7 @@
         "url": "https://apps.apple.com/us/app/crownhall-checkers/id6823714997"
       },
       "googlePlay": {
-        "status": "soon",
+        "status": "live",
         "url": "https://play.google.com/store/apps/details?id=com.equalinformation.draughtsdeluxe.app"
       }
     },
@@ -997,7 +997,7 @@
         "url": "https://apps.apple.com/us/app/sand-net-beach-volleyball/id6829064579"
       },
       "googlePlay": {
-        "status": "soon",
+        "status": "live",
         "url": "https://play.google.com/store/apps/details?id=com.equalinformation.volleyballdeluxe.app"
       }
     },
@@ -1129,13 +1129,14 @@
     "meta": "Sports · Android",
     "description": "Shuttle Strike is badminton you play with one finger. Your racket floats over a glowing ring on a lit court; the ring runs for the shuttle, and you decide every stroke with a swipe. Swipe long and smooth for a high clear, flick short for a drop, swipe fast overhead for a smash, tap to block. Aim by angling your swipe: a glowing arc shows where the shuttle will land before you let go. Works offline. Free to play with ads; an optional monthly ad-free subscription removes them, or earn ad-free time by watching rewarded videos.",
     "version": "1.0.0",
-    "status": "soon",
+    "status": "live",
     "stores": {
       "appStore": {
         "status": "na"
       },
       "googlePlay": {
-        "status": "soon"
+        "status": "live",
+        "url": "https://play.google.com/store/apps/details?id=com.equalinformation.badmintondeluxe.app"
       }
     },
     "supportHref": "app-support-arcforge.html",
@@ -1162,7 +1163,8 @@
         "url": "https://apps.apple.com/us/app/longball-nights/id6829064721"
       },
       "googlePlay": {
-        "status": "soon"
+        "status": "live",
+        "url": "https://play.google.com/store/apps/details?id=com.equalinformation.baseballdeluxe.app"
       }
     },
     "supportHref": "app-support-arcforge.html",
@@ -1269,7 +1271,8 @@
         "url": "https://apps.apple.com/us/app/quillgrid-crosswords/id6829056838"
       },
       "googlePlay": {
-        "status": "soon"
+        "status": "live",
+        "url": "https://play.google.com/store/apps/details?id=com.equalinformation.crossworddeluxe.app"
       }
     },
     "supportHref": "app-support-arcforge.html",
@@ -1421,7 +1424,8 @@
         "url": "https://apps.apple.com/us/app/jigsaw-atelier/id6829076215"
       },
       "googlePlay": {
-        "status": "soon"
+        "status": "live",
+        "url": "https://play.google.com/store/apps/details?id=com.equalinformation.jigsawdeluxe.app"
       }
     },
     "supportHref": "app-support-arcforge.html",
@@ -1738,7 +1742,8 @@
         "url": "https://apps.apple.com/us/app/spin-circuit-table-tennis/id6829074719"
       },
       "googlePlay": {
-        "status": "soon"
+        "status": "live",
+        "url": "https://play.google.com/store/apps/details?id=com.equalinformation.tabletennisdeluxe.app"
       }
     },
     "supportHref": "app-support-arcforge.html",
@@ -1819,7 +1824,8 @@
         "url": "https://apps.apple.com/us/app/topspin-tennis-ntrp-tour/id6829063981"
       },
       "googlePlay": {
-        "status": "soon"
+        "status": "live",
+        "url": "https://play.google.com/store/apps/details?id=com.equalinformation.tennisdeluxe.app"
       }
     },
     "supportHref": "app-support-arcforge.html",
