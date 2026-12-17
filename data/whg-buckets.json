@@ -1,5 +1,85 @@
 [
  {
+  "bucket": "board-and-dice-of-the-world",
+  "short": "board-and-dice",
+  "status": "live",
+  "package": "com.equalinformation.whg.boardanddiceoftheworld",
+  "name": "Board & Dice of the World",
+  "sub": "Eleven board, sowing, hunt and dice games. Fifteen countries. One atlas of play.",
+  "text": "Each one has a short note on where it comes from and how it is played in the real world. You can play the computer or a friend at sowing, hunt, line and chess-family board games, throw and keep dice in cup games, and bluff a rival at Mia, learn by watching a demonstration, and read the rules at any time. Every game is free to play, with ads. An optional monthly subscription for each game removes its ads.",
+  "games": [
+   {
+    "slug": "dara",
+    "name": "Dara",
+    "icon": "whg-dara-icon.png",
+    "pagePath": "games/452-dara/"
+   },
+   {
+    "slug": "omweso-four-row-sowing",
+    "name": "Omweso",
+    "icon": "whg-omweso-four-row-sowing-icon.png",
+    "pagePath": "games/1176-omweso/"
+   },
+   {
+    "slug": "mangala-turkish-sowing",
+    "name": "Mangala",
+    "icon": "whg-mangala-turkish-sowing-icon.png",
+    "pagePath": "games/1164-mangala/"
+   },
+   {
+    "slug": "shatar-mongolian-chess",
+    "name": "Mongolian chess (shatar)",
+    "icon": "whg-shatar-mongolian-chess-icon.png",
+    "pagePath": "games/943-mongolian-chess/"
+   },
+   {
+    "slug": "shisima-kenya",
+    "name": "Shisima",
+    "icon": "whg-shisima-kenya-icon.png",
+    "pagePath": "games/865-shisima/"
+   },
+   {
+    "slug": "kaooa-india",
+    "name": "Kaooa",
+    "icon": "whg-kaooa-india-icon.png"
+   },
+   {
+    "slug": "hounds-and-jackals-58-holes",
+    "name": "Hounds and Jackals",
+    "icon": "whg-hounds-and-jackals-58-holes-icon.png"
+   },
+   {
+    "slug": "generala-five-dice-cup",
+    "name": "Generala",
+    "icon": "whg-generala-five-dice-cup-icon.png",
+    "pagePath": "games/422-generala/"
+   },
+   {
+    "slug": "ship-captain-crew",
+    "name": "Ship, Captain and Crew",
+    "icon": "whg-ship-captain-crew-icon.png"
+   },
+   {
+    "slug": "ten-thousand-dice",
+    "name": "Ten Thousand",
+    "icon": "whg-ten-thousand-dice-icon.png"
+   },
+   {
+    "slug": "mia-bluffing-dice",
+    "name": "Mia",
+    "icon": "whg-mia-bluffing-dice-icon.png"
+   }
+  ],
+  "version": "1.1.2",
+  "appsPath": "apps/board-and-dice-of-the-world/",
+  "countryCount": 15,
+  "ios": {
+   "status": "live",
+   "url": "https://apps.apple.com/us/app/board-dice-of-the-world/id6829062171",
+   "version": "1.1.0"
+  }
+ },
+ {
   "bucket": "wind-and-voice-of-the-world",
   "short": "wind-and-voice",
   "status": "live",

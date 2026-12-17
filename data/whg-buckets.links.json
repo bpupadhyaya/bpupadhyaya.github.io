@@ -4,6 +4,7 @@
  "https://equalinformation.com/world-heritage-games-site/apps/ball-games-of-the-world/": true,
  "https://equalinformation.com/world-heritage-games-site/apps/basketry-and-straw-of-the-world/": true,
  "https://equalinformation.com/world-heritage-games-site/apps/bells-and-log-drums/": true,
+ "https://equalinformation.com/world-heritage-games-site/apps/board-and-dice-of-the-world/": true,
  "https://equalinformation.com/world-heritage-games-site/apps/clay-and-kiln-of-the-world/": true,
  "https://equalinformation.com/world-heritage-games-site/apps/conga-daf-and-udu-drums/": true,
  "https://equalinformation.com/world-heritage-games-site/apps/folk-dance-of-the-world/": true,
@@ -57,7 +58,9 @@
  "https://equalinformation.com/world-heritage-games-site/games/11180-ceramica-saramenha/": true,
  "https://equalinformation.com/world-heritage-games-site/games/11615-wajima-nuri/": true,
  "https://equalinformation.com/world-heritage-games-site/games/11625-edo-kimekomi-doll/": true,
+ "https://equalinformation.com/world-heritage-games-site/games/1164-mangala/": true,
  "https://equalinformation.com/world-heritage-games-site/games/11700-pyeongyeong/": true,
+ "https://equalinformation.com/world-heritage-games-site/games/1176-omweso/": true,
  "https://equalinformation.com/world-heritage-games-site/games/120-rosemaling/": true,
  "https://equalinformation.com/world-heritage-games-site/games/121-glassblowing/": true,
  "https://equalinformation.com/world-heritage-games-site/games/1229-antaimoro-flower-paper/": true,
@@ -229,6 +232,7 @@
  "https://equalinformation.com/world-heritage-games-site/games/414-welsh-love-spoon-carving/": true,
  "https://equalinformation.com/world-heritage-games-site/games/417-highland-sword-dance/": true,
  "https://equalinformation.com/world-heritage-games-site/games/4201-tromba-marina/": true,
+ "https://equalinformation.com/world-heritage-games-site/games/422-generala/": true,
  "https://equalinformation.com/world-heritage-games-site/games/4230-tulum/": true,
  "https://equalinformation.com/world-heritage-games-site/games/4258-uilleann-pipes/": true,
  "https://equalinformation.com/world-heritage-games-site/games/429-talavera-tile-painting/": true,
@@ -237,6 +241,7 @@
  "https://equalinformation.com/world-heritage-games-site/games/4446-yunluo/": true,
  "https://equalinformation.com/world-heritage-games-site/games/4460-zhostovo-painting/": true,
  "https://equalinformation.com/world-heritage-games-site/games/447-netball/": true,
+ "https://equalinformation.com/world-heritage-games-site/games/452-dara/": true,
  "https://equalinformation.com/world-heritage-games-site/games/456-novuss/": true,
  "https://equalinformation.com/world-heritage-games-site/games/471-four-square/": true,
  "https://equalinformation.com/world-heritage-games-site/games/477-stickball/": true,
@@ -314,6 +319,8 @@
  "https://equalinformation.com/world-heritage-games-site/games/7920-silimba/": true,
  "https://equalinformation.com/world-heritage-games-site/games/81-croquet/": true,
  "https://equalinformation.com/world-heritage-games-site/games/8179-family-island-regatta/": true,
+ "https://equalinformation.com/world-heritage-games-site/games/865-shisima/": true,
  "https://equalinformation.com/world-heritage-games-site/games/89-agaseke-basket-weaving/": true,
- "https://equalinformation.com/world-heritage-games-site/games/9264-vanka-vstanka/": true
+ "https://equalinformation.com/world-heritage-games-site/games/9264-vanka-vstanka/": true,
+ "https://equalinformation.com/world-heritage-games-site/games/943-mongolian-chess/": true
 }
