@@ -586,17 +586,17 @@
         "url": "https://apps.apple.com/app/shogi-deluxe/id6823714733"
       },
       "googlePlay": {
-        "status": "soon",
+        "status": "live",
         "url": "https://play.google.com/store/apps/details?id=com.equalinformation.shogideluxe.app"
       }
     },
-    "supportHref": "app-support-arcforge.html",
-    "privacyHref": "privacy-arcforge.html",
-    "date": "2026-10-16",
     "demo": {
       "label": "Play the free browser demo",
       "href": "https://equalinformation.com/games-site/games/shogi-generals-and-drops/play/"
-    }
+    },
+    "supportHref": "app-support-shogideluxe.html",
+    "privacyHref": "privacy-shogideluxe.html",
+    "date": "2026-10-16"
   },
   {
     "slug": "draughtsdeluxe",
