@@ -1163,5 +1163,57 @@
       "&nbsp;&middot;&nbsp;",
       "<a href=\"app-support-safety-bite-guide.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">App Support</a>"
     ]
+  },
+  {
+    "slug": "slimwick",
+    "cardClass": "app-card nutrisize",
+    "order": 37,
+    "cardAttrs": "onclick=\"if(event.target.tagName!=='A')window.location='app-support-util-image-compress.html'\" style=\"cursor:pointer;\"",
+    "iconClass": "blue",
+    "iconHtml": "&#128444;",
+    "titleHtml": "Image Compressor: Slimwick",
+    "tag": {
+      "class": "stable",
+      "html": "Live on the App Store",
+      "style": "background: rgba(34,197,94,0.15); color: #22c55e;"
+    },
+    "descriptionHtml": "Compress and resize photos to a target file size or pixel size, right on your phone. Slimwick can also remove location and camera details from copies and shows you what was removed and what was kept. Compression happens on your device and the app works in airplane mode.",
+    "platforms": [
+      {
+        "label": "iOS",
+        "href": "https://apps.apple.com/us/app/image-compressor-slimwick/id6834737267"
+      }
+    ],
+    "footerHtml": [
+      "<a href=\"privacy-util-image-compress.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">Privacy</a>",
+      "&nbsp;&middot;&nbsp;",
+      "<a href=\"app-support-util-image-compress.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">App Support</a>"
+    ]
+  },
+  {
+    "slug": "lexidial",
+    "cardClass": "app-card nutrisize",
+    "order": 38,
+    "cardAttrs": "onclick=\"if(event.target.tagName!=='A')window.location='app-support-word-daily-multilang.html'\" style=\"cursor:pointer;\"",
+    "iconClass": "blue",
+    "iconHtml": "&#128273;",
+    "titleHtml": "Daily Word Game: Lexidial",
+    "tag": {
+      "class": "stable",
+      "html": "Live on the App Store",
+      "style": "background: rgba(34,197,94,0.15); color: #22c55e;"
+    },
+    "descriptionHtml": "A daily five-letter word puzzle in English, Portuguese and Spanish, played with a brass dial. Swipe each drum to a letter, then press Try: each drum shows a check mark when right or chevrons telling you whether the secret letter comes earlier or later in the alphabet. The daily puzzle is calculated on your device from the calendar date, so no connection is needed.",
+    "platforms": [
+      {
+        "label": "iOS",
+        "href": "https://apps.apple.com/us/app/daily-word-game-lexidial/id6834731252"
+      }
+    ],
+    "footerHtml": [
+      "<a href=\"privacy-word-daily-multilang.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">Privacy</a>",
+      "&nbsp;&middot;&nbsp;",
+      "<a href=\"app-support-word-daily-multilang.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">App Support</a>"
+    ]
   }
 ]
