@@ -1111,5 +1111,57 @@
     "footerHtml": [
       "<a href=\"https://equalinformation.com/medforge-site/\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">Website</a>"
     ]
+  },
+  {
+    "slug": "portlume",
+    "cardClass": "app-card nutrisize",
+    "order": 35,
+    "cardAttrs": "onclick=\"if(event.target.tagName!=='A')window.location='app-support-util-passport-photo.html'\" style=\"cursor:pointer;\"",
+    "iconClass": "blue",
+    "iconHtml": "&#128247;",
+    "titleHtml": "Passport Photo Maker: Portlume",
+    "tag": {
+      "class": "stable",
+      "html": "Live on the App Store",
+      "style": "background: rgba(34,197,94,0.15); color: #22c55e;"
+    },
+    "descriptionHtml": "Passport, visa and ID photos made on your phone. Portlume turns a portrait into a correctly sized photo (for example 2x2 inch or 35x45 mm), a digital upload file or a print sheet, with sizes for 39 countries and areas and custom sizes for the rest. Everything is processed on your device and the app works offline, with no account. Photo rules differ by country and change over time, so each rule shows the date it was reviewed and a link to the official page.",
+    "platforms": [
+      {
+        "label": "iOS",
+        "href": "https://apps.apple.com/us/app/passport-photo-maker-portlume/id6834714497"
+      }
+    ],
+    "footerHtml": [
+      "<a href=\"privacy-util-passport-photo.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">Privacy</a>",
+      "&nbsp;&middot;&nbsp;",
+      "<a href=\"app-support-util-passport-photo.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">App Support</a>"
+    ]
+  },
+  {
+    "slug": "fangwell",
+    "cardClass": "app-card nutrisize",
+    "order": 36,
+    "cardAttrs": "onclick=\"if(event.target.tagName!=='A')window.location='app-support-safety-bite-guide.html'\" style=\"cursor:pointer;\"",
+    "iconClass": "green",
+    "iconHtml": "&#128013;",
+    "titleHtml": "Bite First Aid Guide: Fangwell",
+    "tag": {
+      "class": "stable",
+      "html": "Live on the App Store",
+      "style": "background: rgba(34,197,94,0.15); color: #22c55e;"
+    },
+    "descriptionHtml": "An offline first-aid guide for snake, spider, scorpion, animal, insect and marine bites and stings. Guides, sources, quizzes and flashcards are all inside the app, with region packs for local guidance and emergency numbers. General information only: it does not diagnose, does not identify animals, and is not a substitute for emergency services or a health professional. Your settings and progress stay on your device.",
+    "platforms": [
+      {
+        "label": "iOS",
+        "href": "https://apps.apple.com/us/app/bite-first-aid-guide-fangwell/id6834734876"
+      }
+    ],
+    "footerHtml": [
+      "<a href=\"privacy-safety-bite-guide.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">Privacy</a>",
+      "&nbsp;&middot;&nbsp;",
+      "<a href=\"app-support-safety-bite-guide.html\" style=\"color: var(--accent-blue); text-decoration: none;\" target=\"_blank\" rel=\"noopener\">App Support</a>"
+    ]
   }
 ]
