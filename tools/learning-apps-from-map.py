@@ -18,7 +18,7 @@ EXTRA = {
  'Gradvale':'University courses','Axonlume':'Medical','Bindwell':'Medical','Handoffly':'Professional & licensing','Pyrolo':'University courses','Arrayo':'University courses',
  'Rewardwell':'University courses','Lexiesta':'Exam prep','Loopmoor':'University courses','Gearwick':'K-12','Flagstep':'Exam prep','Timesprint':'K-12',
  'Lexiridge':'Exam prep','Vignetta':'Medical','Actvane':'Exam prep','Satwick':'Exam prep','Mbavane':'Exam prep','Syllogra':'Exam prep','Ivormere':'Professional & licensing','Ketnex':'Professional & licensing',
- 'Qubane':'University courses',
+ 'Qubane':'University courses','Kinevo':'University courses',
 }
 MED = re.compile(r'anatom|medic|nurs|pharm|dent|neuro', re.I)
 def brand(n): return n.split(':')[-1].strip() if ':' in n else n
