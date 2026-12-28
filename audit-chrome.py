@@ -22,4 +22,6 @@ for f, m in bad: print('  ', f, '->', ', '.join(m))
 # generated home-page lists (apps + standalone games) must match data/*.json
 g = subprocess.run(['node', 'tools/build-site-lists.mjs', '--check'], capture_output=True, text=True)
 print(g.stdout.strip() or g.stderr.strip())
-sys.exit(1 if bad or g.returncode else 0)
+l = subprocess.run(['node', 'tools/build-learning-list.mjs', '--check'], capture_output=True, text=True)
+print((l.stdout.strip() or l.stderr.strip()))
+sys.exit(1 if bad or g.returncode or l.returncode else 0)

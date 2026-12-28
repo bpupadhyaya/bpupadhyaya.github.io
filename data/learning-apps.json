@@ -1,0 +1,1802 @@
+[
+ {
+  "name": "AI Literacy for Teens",
+  "brand": "Cogwick",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/ai-literacy-for-teens-cogwick/id6837555268",
+  "googlePlay": "",
+  "support": "app-support-cogwick.html"
+ },
+ {
+  "name": "Computing Grade 5",
+  "brand": "Zindle",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/computing-grade-5-zindle/id6840931978",
+  "googlePlay": "",
+  "support": "app-support-computing-grade-5-zindle.html"
+ },
+ {
+  "name": "English Grade 1",
+  "brand": "Plimbrook",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-grade-1-plimbrook/id6840411051",
+  "googlePlay": "",
+  "support": "app-support-plimbrook.html"
+ },
+ {
+  "name": "English Grade 3",
+  "brand": "Vellumby",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-grade-3-vellumby/id6840411240",
+  "googlePlay": "",
+  "support": "app-support-english-grade-3-vellumby.html"
+ },
+ {
+  "name": "English Grade 4",
+  "brand": "Hesperquin",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-grade-4-hesperquin/id6840411135",
+  "googlePlay": "",
+  "support": "app-support-english-grade-4-hesperquin.html"
+ },
+ {
+  "name": "English Grade 5",
+  "brand": "Marrowquay",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-grade-5-marrowquay/id6840411221",
+  "googlePlay": "",
+  "support": "app-support-english-grade-5-marrowquay.html"
+ },
+ {
+  "name": "English Grade 6",
+  "brand": "Kithrane",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-grade-6-kithrane/id6840411085",
+  "googlePlay": "",
+  "support": "app-support-kithrane.html"
+ },
+ {
+  "name": "English Grade 9",
+  "brand": "Veskaline",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-grade-9-veskaline/id6840411310",
+  "googlePlay": "",
+  "support": "app-support-veskaline.html"
+ },
+ {
+  "name": "English Nursery",
+  "brand": "Hummadell",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/english-nursery-hummadell/id6840410757",
+  "googlePlay": "",
+  "support": "support-hummadell.html"
+ },
+ {
+  "name": "Finance Grade 5",
+  "brand": "Barterly",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/finance-grade-5-barterly/id6840875401",
+  "googlePlay": "",
+  "support": "app-support-finance-grade-5-barterly.htm"
+ },
+ {
+  "name": "Finance Grade 6",
+  "brand": "Costabel",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/finance-grade-6-costabel/id6840875785",
+  "googlePlay": "",
+  "support": "app-support-costabel.html"
+ },
+ {
+  "name": "First Robotics",
+  "brand": "Gearwick",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/first-robotics-gearwick/id6837574043",
+  "googlePlay": "",
+  "support": "app-support-gearwick.html"
+ },
+ {
+  "name": "Geography Grade 6",
+  "brand": "Lattivo",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/geography-grade-6-lattivo/id6840877299",
+  "googlePlay": "",
+  "support": "app-support-geography-grade-6-lattivo.htm"
+ },
+ {
+  "name": "Health LKG",
+  "brand": "Munchley",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/health-lkg-munchley/id6840873633",
+  "googlePlay": "",
+  "support": "app-support-munchley.html"
+ },
+ {
+  "name": "Health Nursery",
+  "brand": "Pipplum",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/health-nursery-pipplum/id6840873273",
+  "googlePlay": "",
+  "support": "app-support-health-nursery-pipplum.html"
+ },
+ {
+  "name": "Health UKG",
+  "brand": "Thumpkin",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/health-ukg-thumpkin/id6840873429",
+  "googlePlay": "",
+  "support": "app-support-health-ukg-thumpkin.html"
+ },
+ {
+  "name": "Machine Learning Teens",
+  "brand": "Datamo",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/machine-learning-teens-datamo/id6837554007",
+  "googlePlay": "",
+  "support": "app-support-datamo.html"
+ },
+ {
+  "name": "Math Grade 1",
+  "brand": "Zibbadee",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-1-zibbadee/id6840274125",
+  "googlePlay": "",
+  "support": "app-support-zibbadee.html"
+ },
+ {
+  "name": "Math Grade 10",
+  "brand": "Wrightarc",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-10-wrightarc/id6840202396",
+  "googlePlay": "",
+  "support": "app-support-math-grade-10-wrightarc.html"
+ },
+ {
+  "name": "Math Grade 11",
+  "brand": "Jorrery",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-11-jorrery/id6840202295",
+  "googlePlay": "",
+  "support": "app-support-jorrery.html"
+ },
+ {
+  "name": "Math Grade 12",
+  "brand": "Yondarc",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-12-yondarc/id6840202697",
+  "googlePlay": "",
+  "support": "app-support-yondarc.html"
+ },
+ {
+  "name": "Math Grade 3",
+  "brand": "Fennimo",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-3-fennimo/id6840274197",
+  "googlePlay": "",
+  "support": "app-support-math-grade-3-fennimo.html"
+ },
+ {
+  "name": "Math Grade 4",
+  "brand": "Corvadle",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-4-corvadle/id6840274504",
+  "googlePlay": "",
+  "support": "app-support-math-grade-4-corvadle.html"
+ },
+ {
+  "name": "Math Grade 5",
+  "brand": "Brisklet",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-5-brisklet/id6840274403",
+  "googlePlay": "",
+  "support": "app-support-math-grade-5-brisklet.html"
+ },
+ {
+  "name": "Math Grade 6",
+  "brand": "Orriqua",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-6-orriqua/id6840274552",
+  "googlePlay": "",
+  "support": "app-support-orriqua.html"
+ },
+ {
+  "name": "Math Grade 7",
+  "brand": "Quoinstake",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-7-quoinstake/id6840201953",
+  "googlePlay": "",
+  "support": "app-support-quoinstake.html"
+ },
+ {
+  "name": "Math Grade 8",
+  "brand": "Rivetally",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-8-rivetally/id6840176853",
+  "googlePlay": "",
+  "support": "app-support-rivetally.html"
+ },
+ {
+  "name": "Math Grade 9",
+  "brand": "Vibrelume",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-grade-9-vibrelume/id6840202077",
+  "googlePlay": "",
+  "support": "app-support-math-grade-9-vibrelume.html"
+ },
+ {
+  "name": "Math LKG",
+  "brand": "Pipperoo",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-lkg-pipperoo/id6840274106",
+  "googlePlay": "",
+  "support": "app-support-pipperoo.html"
+ },
+ {
+  "name": "Math Nursery",
+  "brand": "Pomwillow",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-nursery-pomwillow/id6840273850",
+  "googlePlay": "",
+  "support": "app-support-math-nursery-pomwillow.html"
+ },
+ {
+  "name": "Math UKG",
+  "brand": "Tumblekin",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/math-ukg-tumblekin/id6840274039",
+  "googlePlay": "",
+  "support": "app-support-math-ukg-tumblekin.html"
+ },
+ {
+  "name": "Science Grade 1",
+  "brand": "Fernibble",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-1-fernibble/id6840411847",
+  "googlePlay": "",
+  "support": "app-support-fernibble.html"
+ },
+ {
+  "name": "Science Grade 3",
+  "brand": "Lodepuffin",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-3-lodepuffin/id6840411745",
+  "googlePlay": "",
+  "support": "app-support-lodepuffin.html"
+ },
+ {
+  "name": "Science Grade 4",
+  "brand": "Cragaloo",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-4-cragaloo/id6840412020",
+  "googlePlay": "",
+  "support": "app-support-science-grade-4-cragaloo.html"
+ },
+ {
+  "name": "Science Grade 5",
+  "brand": "Skyladle",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-5-skyladle/id6840411898",
+  "googlePlay": "",
+  "support": "app-support-science-grade-5-skyladle.html"
+ },
+ {
+  "name": "Science Grade 6",
+  "brand": "Brimmantle",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-6-brimmantle/id6840412205",
+  "googlePlay": "",
+  "support": "app-support-brimmantle.html"
+ },
+ {
+  "name": "Science Grade 7",
+  "brand": "Cindrapel",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-7-cindrapel/id6840412266",
+  "googlePlay": "",
+  "support": "app-support-cindrapel.html"
+ },
+ {
+  "name": "Science Grade 9",
+  "brand": "Vessaluna",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/science-grade-9-vessaluna/id6840412164",
+  "googlePlay": "",
+  "support": "app-support-science-grade-9-vessaluna.html"
+ },
+ {
+  "name": "Social Grade 6",
+  "brand": "Zephlin",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/social-grade-6-zephlin/id6840880380",
+  "googlePlay": "",
+  "support": "app-support-social-grade-6-zephlin.htm"
+ },
+ {
+  "name": "A Level Accounting",
+  "brand": "Tickmarrow",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-accounting-tickmarrow/id6840203824",
+  "googlePlay": "",
+  "support": "app-support-tickmarrow.html"
+ },
+ {
+  "name": "A Level Business",
+  "brand": "Stakeford",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-business-stakeford/id6839102123",
+  "googlePlay": "",
+  "support": "app-support-stakeford.html"
+ },
+ {
+  "name": "A Level Chemistry",
+  "brand": "Molewick",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-chemistry-molewick/id6838950927",
+  "googlePlay": "",
+  "support": "app-support-alevel-chemistry-molewick.html"
+ },
+ {
+  "name": "A Level Economics",
+  "brand": "Marketmoor",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-economics-marketmoor/id6839094462",
+  "googlePlay": "",
+  "support": "app-support-marketmoor.html"
+ },
+ {
+  "name": "A Level English Lang",
+  "brand": "Lectmere",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-english-lang-lectmere/id6839406593",
+  "googlePlay": "",
+  "support": "app-support-lectmere.html"
+ },
+ {
+  "name": "A Level English Lit",
+  "brand": "Proselind",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-english-lit-proselind/id6839287239",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.proselind.app",
+  "support": "app-support-proselind.html"
+ },
+ {
+  "name": "A Level Geography",
+  "brand": "Terrawick",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-geography-terrawick/id6839292273",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.terrawick.app",
+  "support": "app-support-terrawick.html"
+ },
+ {
+  "name": "A Level History",
+  "brand": "Annalford",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-history-annalford/id6839213841",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.annalford.app",
+  "support": "app-support-annalford.html"
+ },
+ {
+  "name": "A Level Law",
+  "brand": "Lexwren",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-law-lexwren/id6839381991",
+  "googlePlay": "",
+  "support": "app-support-lexwren.html"
+ },
+ {
+  "name": "A Level Maths",
+  "brand": "Surdmere",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-maths-surdmere/id6838481142",
+  "googlePlay": "",
+  "support": "app-support-alevel-maths-surdmere.html"
+ },
+ {
+  "name": "A Level Philosophy",
+  "brand": "Elenquor",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-philosophy-elenquor/id6840203976",
+  "googlePlay": "",
+  "support": "app-support-alevel-philosophy-elenquor.html"
+ },
+ {
+  "name": "A Level Politics",
+  "brand": "Ballotwick",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-politics-ballotwick/id6839308239",
+  "googlePlay": "",
+  "support": "app-support-ballotwick.html"
+ },
+ {
+  "name": "A Level Psych Prep",
+  "brand": "Mindvale",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-psych-prep-mindvale/id6838476799",
+  "googlePlay": "",
+  "support": "app-support-alevel-psychology-mindvale.html"
+ },
+ {
+  "name": "A Level Religion",
+  "brand": "Theowick",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-religion-theowick/id6839535366",
+  "googlePlay": "",
+  "support": "app-support-alevel-religion-theowick.html"
+ },
+ {
+  "name": "A Level Sociology",
+  "brand": "Verstane",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/a-level-sociology-verstane/id6839228504",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.verstane.app",
+  "support": "app-support-verstane.html"
+ },
+ {
+  "name": "Further Maths Prep",
+  "brand": "Argandwick",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/further-maths-prep-argandwick/id6839214419",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.alevelfurthermathsargandwick.app",
+  "support": "app-support-alevel-further-maths-argandwick.html"
+ },
+ {
+  "name": "GCSE Business Prep",
+  "brand": "Bizmere",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-business-prep-bizmere/id6839115122",
+  "googlePlay": "",
+  "support": "app-support-gcse-business-bizmere.html"
+ },
+ {
+  "name": "GCSE Chemistry Prep",
+  "brand": "Chemvale",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-chemistry-prep-chemvale/id6838950941",
+  "googlePlay": "",
+  "support": "app-support-gcse-chemistry-chemvale.html"
+ },
+ {
+  "name": "GCSE Citizenship",
+  "brand": "Hustingale",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-citizenship-hustingale/id6840094134",
+  "googlePlay": "",
+  "support": "hustingale/support.html"
+ },
+ {
+  "name": "GCSE Comp Sci Prep",
+  "brand": "Codemere",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-comp-sci-prep-codemere/id6838204549",
+  "googlePlay": "",
+  "support": "app-support-gcse-comp-sci-codemere.html"
+ },
+ {
+  "name": "GCSE Economics",
+  "brand": "Pennyquay",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-economics-pennyquay/id6839944026",
+  "googlePlay": "",
+  "support": "pennyquay/support.html"
+ },
+ {
+  "name": "GCSE English Lit",
+  "brand": "Quillara",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-english-lit-quillara/id6839244299",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.quillara.app",
+  "support": "app-support-quillara.html"
+ },
+ {
+  "name": "GCSE French Prep",
+  "brand": "Marnelle",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-french-prep-marnelle/id6839232039",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.marnelle.app",
+  "support": "app-support-gcse-french-marnelle.html"
+ },
+ {
+  "name": "GCSE German Prep",
+  "brand": "Lernmoor",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-german-prep-lernmoor/id6839471006",
+  "googlePlay": "",
+  "support": "app-support-gcse-german-lernmoor.html"
+ },
+ {
+  "name": "GCSE Maths Prep",
+  "brand": "Algebrix",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-maths-prep-algebrix/id6838199849",
+  "googlePlay": "",
+  "support": "app-support-gcse-maths-algebrix.html"
+ },
+ {
+  "name": "GCSE Media Studies",
+  "brand": "Cuebarrow",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-media-studies-cuebarrow/id6840201715",
+  "googlePlay": "",
+  "support": "cuebarrow/support.html"
+ },
+ {
+  "name": "GCSE PE",
+  "brand": "Sinewren",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-pe-sinewren/id6839806575",
+  "googlePlay": "",
+  "support": "app-support-gcse-pe-sinewren.html"
+ },
+ {
+  "name": "GCSE Physics Prep",
+  "brand": "Physvane",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-physics-prep-physvane/id6838178077",
+  "googlePlay": "",
+  "support": "app-support-physvane.html"
+ },
+ {
+  "name": "GCSE Psychology",
+  "brand": "Psychlark",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-psychology-psychlark/id6839369540",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.psychlark.app",
+  "support": "app-support-gcse-psychology-psychlark.html"
+ },
+ {
+  "name": "GCSE Relig Studies",
+  "brand": "Creedwren",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-relig-studies-creedwren/id6839405028",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.gcsereligiousstudiescreedwren.app",
+  "support": "app-support-gcse-religious-studies-creedwren.html"
+ },
+ {
+  "name": "GCSE Science Prep",
+  "brand": "Orbitane",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-science-prep-orbitane/id6838471925",
+  "googlePlay": "",
+  "support": "app-support-orbitane.html"
+ },
+ {
+  "name": "GCSE Sociology",
+  "brand": "Folkvane",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-sociology-folkvane/id6839511091",
+  "googlePlay": "",
+  "support": "app-support-gcse-sociology-folkvane.html"
+ },
+ {
+  "name": "GCSE Spanish Prep",
+  "brand": "Tildara",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-spanish-prep-tildara/id6839214107",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.tildara.app",
+  "support": "app-support-gcse-spanish-tildara.html"
+ },
+ {
+  "name": "GCSE Statistics",
+  "brand": "Quartwren",
+  "category": "GCSE & A Level",
+  "appStore": "https://apps.apple.com/us/app/gcse-statistics-quartwren/id6839332824",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.quartwren.app",
+  "support": "app-support-gcse-statistics-quartwren.html"
+ },
+ {
+  "name": "African American AP",
+  "brand": "Griotly",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/african-american-ap-griotly/id6839839597",
+  "googlePlay": "",
+  "support": "app-support-griotly.html"
+ },
+ {
+  "name": "Art History AP",
+  "brand": "Plinthwell",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/art-history-ap-plinthwell/id6839892993",
+  "googlePlay": "",
+  "support": "app-support-plinthwell.html"
+ },
+ {
+  "name": "Biology AP",
+  "brand": "Cellmoor",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/biology-ap-cellmoor/id6839412925",
+  "googlePlay": "",
+  "support": "app-support-cellmoor.html"
+ },
+ {
+  "name": "Business Finance AP",
+  "brand": "Tillmark",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/business-finance-ap-tillmark/id6839847271",
+  "googlePlay": "",
+  "support": "app-support-business-finance-ap-tillmark.html"
+ },
+ {
+  "name": "CS Principles AP",
+  "brand": "Bitfern",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/cs-principles-ap-bitfern/id6839530694",
+  "googlePlay": "",
+  "support": "app-support-bitfern.html"
+ },
+ {
+  "name": "Calculus AB AP",
+  "brand": "Derivane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/calculus-ab-ap-derivane/id6835740843",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.derivane.app",
+  "support": "app-support-derivane.html"
+ },
+ {
+  "name": "Calculus BC AP",
+  "brand": "Taylorine",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/calculus-bc-ap-taylorine/id6835755368",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.taylorine.app",
+  "support": "app-support-taylorine.html"
+ },
+ {
+  "name": "Chemistry AP",
+  "brand": "Molvane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/chemistry-ap-molvane/id6837483483",
+  "googlePlay": "",
+  "support": "app-support-molvane.html"
+ },
+ {
+  "name": "Chinese Language AP",
+  "brand": "Hanquill",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/chinese-language-ap-hanquill/id6839898470",
+  "googlePlay": "",
+  "support": "app-support-hanquill.html"
+ },
+ {
+  "name": "Comparative Gov AP",
+  "brand": "Polityloom",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/comparative-gov-ap-polityloom/id6839977185",
+  "googlePlay": "",
+  "support": "app-support-polityloom.html"
+ },
+ {
+  "name": "Computer Science A AP",
+  "brand": "Bytelet",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/computer-science-a-ap-bytelet/id6837493848",
+  "googlePlay": "",
+  "support": "app-support-bytelet.html"
+ },
+ {
+  "name": "Cybersecurity AP",
+  "brand": "Sentrine",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/cybersecurity-ap-sentrine/id6839842587",
+  "googlePlay": "",
+  "support": "app-support-sentrine.html"
+ },
+ {
+  "name": "English Lang AP",
+  "brand": "Suasella",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/english-lang-ap-suasella/id6839796051",
+  "googlePlay": "",
+  "support": "app-support-suasella.html"
+ },
+ {
+  "name": "English Lit AP",
+  "brand": "Enjambra",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/english-lit-ap-enjambra/id6839800455",
+  "googlePlay": "",
+  "support": "app-support-enjambra.html"
+ },
+ {
+  "name": "Environmental Sci AP",
+  "brand": "Verdmere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/environmental-sci-ap-verdmere/id6839470242",
+  "googlePlay": "",
+  "support": "app-support-verdmere.html"
+ },
+ {
+  "name": "European History AP",
+  "brand": "Belfrayne",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/european-history-ap-belfrayne/id6839794790",
+  "googlePlay": "",
+  "support": "app-support-belfrayne.html"
+ },
+ {
+  "name": "French Language AP",
+  "brand": "Causelin",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/french-language-ap-causelin/id6839860777",
+  "googlePlay": "",
+  "support": "app-support-causelin.html"
+ },
+ {
+  "name": "German Language AP",
+  "brand": "Wortmoor",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/german-language-ap-wortmoor/id6839862285",
+  "googlePlay": "",
+  "support": "app-support-wortmoor.html"
+ },
+ {
+  "name": "Human Geography AP",
+  "brand": "Glenvane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/human-geography-ap-glenvane/id6839765509",
+  "googlePlay": "",
+  "support": "app-support-glenvane.html"
+ },
+ {
+  "name": "IB Biology Prep",
+  "brand": "Genemere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-biology-prep-genemere/id6839046777",
+  "googlePlay": "",
+  "support": "app-support-ib-biology-genemere.html"
+ },
+ {
+  "name": "IB Business Mgmt",
+  "brand": "Orrenmere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-business-mgmt-orrenmere/id6839236686",
+  "googlePlay": "",
+  "support": "app-support-ib-business-management-orrenmere.html"
+ },
+ {
+  "name": "IB Chemistry Prep",
+  "brand": "Reagmere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-chemistry-prep-reagmere/id6839105836",
+  "googlePlay": "",
+  "support": "app-support-ib-chemistry-reagmere.html"
+ },
+ {
+  "name": "IB Computer Science",
+  "brand": "Nodewren",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-computer-science-nodewren/id6839343845",
+  "googlePlay": "",
+  "support": "app-support-ib-computer-science-nodewren.html"
+ },
+ {
+  "name": "IB Digital Society",
+  "brand": "Wiremoot",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-digital-society-wiremoot/id6840202186",
+  "googlePlay": "",
+  "support": "support-wiremoot.html"
+ },
+ {
+  "name": "IB ESS Prep",
+  "brand": "Envirowick",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-ess-prep-envirowick/id6839815843",
+  "googlePlay": "",
+  "support": "app-support-ib-ess-envirowick.html"
+ },
+ {
+  "name": "IB Economics Prep",
+  "brand": "Scarvane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-economics-prep-scarvane/id6839211393",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.ibeconomicsscarvane.app",
+  "support": "app-support-ib-economics-scarvane.html"
+ },
+ {
+  "name": "IB English A Prep",
+  "brand": "Tropelark",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-english-a-prep-tropelark/id6839471123",
+  "googlePlay": "",
+  "support": "app-support-ib-english-a-tropelark.html"
+ },
+ {
+  "name": "IB English Lit Prep",
+  "brand": "Inkfathom",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-english-lit-prep-inkfathom/id6839938148",
+  "googlePlay": "",
+  "support": "app-support-ib-english-lit-inkfathom.html"
+ },
+ {
+  "name": "IB Geography Prep",
+  "brand": "Cartovane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-geography-prep-cartovane/id6839434037",
+  "googlePlay": "",
+  "support": "app-support-ib-geography-cartovane.html"
+ },
+ {
+  "name": "IB Global Politics",
+  "brand": "Sovrelle",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-global-politics-sovrelle/id6839512428",
+  "googlePlay": "",
+  "support": "app-support-ib-global-politics-sovrelle.html"
+ },
+ {
+  "name": "IB History Prep",
+  "brand": "Chronelle",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-history-prep-chronelle/id6839384224",
+  "googlePlay": "",
+  "support": "app-support-ib-history-chronelle.html"
+ },
+ {
+  "name": "IB Maths AI Prep",
+  "brand": "Modelwick",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-maths-ai-prep-modelwick/id6839367197",
+  "googlePlay": "",
+  "support": "app-support-ib-maths-ai-modelwick.html"
+ },
+ {
+  "name": "IB Maths Prep",
+  "brand": "Integrex",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-maths-prep-integrex/id6838950999",
+  "googlePlay": "",
+  "support": "app-support-ib-maths-integrex.html"
+ },
+ {
+  "name": "IB Physics Prep",
+  "brand": "Planetwick",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-physics-prep-planetwick/id6838473895",
+  "googlePlay": "",
+  "support": "app-support-ib-physics-planetwick.html"
+ },
+ {
+  "name": "IB Psychology Prep",
+  "brand": "Psychwren",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/ib-psychology-prep-psychwren/id6839285032",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.ibpsychologypsychwren.app",
+  "support": "app-support-ib-psychology-psychwren.html"
+ },
+ {
+  "name": "Italian Language AP",
+  "brand": "Favellume",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/italian-language-ap-favellume/id6840095305",
+  "googlePlay": "",
+  "support": "favellume/support.html"
+ },
+ {
+  "name": "Japanese Language AP",
+  "brand": "Kotoriel",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/japanese-language-ap-kotoriel/id6839951804",
+  "googlePlay": "",
+  "support": "app-support-kotoriel.html"
+ },
+ {
+  "name": "Latin AP",
+  "brand": "Stilmere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/latin-ap-stilmere/id6839863475",
+  "googlePlay": "",
+  "support": "app-support-stilmere.html"
+ },
+ {
+  "name": "Macroeconomics AP",
+  "brand": "Fiscavo",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/macroeconomics-ap-fiscavo/id6839453710",
+  "googlePlay": "",
+  "support": "app-support-fiscavo.html"
+ },
+ {
+  "name": "Microeconomics AP",
+  "brand": "Pricevane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/microeconomics-ap-pricevane/id6839471808",
+  "googlePlay": "",
+  "support": "app-support-pricevane.html"
+ },
+ {
+  "name": "Music Theory AP",
+  "brand": "Cadenmoor",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/music-theory-ap-cadenmoor/id6839843969",
+  "googlePlay": "",
+  "support": "app-support-cadenmoor.html"
+ },
+ {
+  "name": "Physics 1 AP",
+  "brand": "Forcebrook",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/physics-1-ap-forcebrook/id6835762555",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.forcebrook.app",
+  "support": "app-support-forcebrook.html"
+ },
+ {
+  "name": "Physics 2 AP",
+  "brand": "Voltmoor",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/physics-2-ap-voltmoor/id6835765643",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.voltmoor.app",
+  "support": "app-support-voltmoor.html"
+ },
+ {
+  "name": "Physics C E&M AP",
+  "brand": "Gaussmere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/physics-c-e-m-ap-gaussmere/id6835773639",
+  "googlePlay": "",
+  "support": "app-support-gaussmere.html"
+ },
+ {
+  "name": "Physics C Mech AP",
+  "brand": "Vectorfen",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/physics-c-mech-ap-vectorfen/id6835770526",
+  "googlePlay": "",
+  "support": "app-support-vectorfen.html"
+ },
+ {
+  "name": "Precalculus AP",
+  "brand": "Funcrest",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/precalculus-ap-funcrest/id6835758151",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.funcrest.app",
+  "support": "app-support-funcrest.html"
+ },
+ {
+  "name": "Psychology AP",
+  "brand": "Mindcrest",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/psychology-ap-mindcrest/id6839433289",
+  "googlePlay": "",
+  "support": "app-support-mindcrest.html"
+ },
+ {
+  "name": "Spanish Language AP",
+  "brand": "Vozmere",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/spanish-language-ap-vozmere/id6839849180",
+  "googlePlay": "",
+  "support": "app-support-vozmere.html"
+ },
+ {
+  "name": "Spanish Lit AP",
+  "brand": "Letrafen",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/spanish-lit-ap-letrafen/id6839905251",
+  "googlePlay": "",
+  "support": "app-support-letrafen.html"
+ },
+ {
+  "name": "Statistics AP",
+  "brand": "Sampleford",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/statistics-ap-sampleford/id6835757471",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.sampleford.app",
+  "support": "app-support-sampleford.html"
+ },
+ {
+  "name": "US Gov AP",
+  "brand": "Ratifane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/us-gov-ap-ratifane/id6839507795",
+  "googlePlay": "",
+  "support": "app-support-us-gov-ap-ratifane.html"
+ },
+ {
+  "name": "US History AP",
+  "brand": "Gavelmoor",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/us-history-ap-gavelmoor/id6839474221",
+  "googlePlay": "",
+  "support": "app-support-gavelmoor.html"
+ },
+ {
+  "name": "World History AP",
+  "brand": "Epochane",
+  "category": "IB & AP",
+  "appStore": "https://apps.apple.com/us/app/world-history-ap-epochane/id6839510604",
+  "googlePlay": "",
+  "support": "app-support-epochane.html"
+ },
+ {
+  "name": "ACT Prep & Practice",
+  "brand": "Actvane",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/act-prep-practice-actvane/id6835748613",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.actprep.app",
+  "support": "app-support-actprep.html"
+ },
+ {
+  "name": "College Admissions",
+  "brand": "Applywick",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/college-admissions-applywick/id6837882132",
+  "googlePlay": "",
+  "support": "app-support-applywick.html"
+ },
+ {
+  "name": "College Costs",
+  "brand": "Netwren",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/college-costs-netwren/id6837882277",
+  "googlePlay": "",
+  "support": "app-support-netwren.html"
+ },
+ {
+  "name": "College Essays",
+  "brand": "Draftmere",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/college-essays-draftmere/id6837882333",
+  "googlePlay": "",
+  "support": "app-support-draftmere.html"
+ },
+ {
+  "name": "GMAT Focus Prep",
+  "brand": "Mbavane",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/gmat-focus-prep-mbavane/id6837455023",
+  "googlePlay": "",
+  "support": "app-support-mbavane.html"
+ },
+ {
+  "name": "IELTS TOEFL Vocab",
+  "brand": "Lexiridge",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/ielts-toefl-vocab-lexiridge/id6834737375",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.examieltsvocab.app",
+  "support": "app-support-exam-ielts-vocab.html"
+ },
+ {
+  "name": "Ivy League Admissions",
+  "brand": "Colvane",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/ivy-league-admissions-colvane/id6837928262",
+  "googlePlay": "",
+  "support": "app-support-colvane.html"
+ },
+ {
+  "name": "LSAT Prep",
+  "brand": "Syllogra",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/lsat-prep-syllogra/id6837552642",
+  "googlePlay": "",
+  "support": "app-support-syllogra.html"
+ },
+ {
+  "name": "SAT Prep Digital",
+  "brand": "Satwick",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/sat-prep-digital-satwick/id6835746201",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.satactprep.app",
+  "support": "app-support-satactprep.html"
+ },
+ {
+  "name": "Spanish Flashcards",
+  "brand": "Lexiesta",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/spanish-flashcards-lexiesta/id6834732687",
+  "googlePlay": "",
+  "support": "app-support-lang-flashcards-es.html"
+ },
+ {
+  "name": "Top-Tier Admission",
+  "brand": "Summit",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/top-tier-admission-summit/id6837927962",
+  "googlePlay": "",
+  "support": "app-support-summit.html"
+ },
+ {
+  "name": "Advanced Math Mastery",
+  "brand": "Fourix",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/advanced-math-mastery-fourix/id6840497843",
+  "googlePlay": "",
+  "support": "app-support-mastery-advanced-math-fourix.html"
+ },
+ {
+  "name": "Advanced RL",
+  "brand": "Policyridge",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/advanced-rl-policyridge/id6837480276",
+  "googlePlay": "",
+  "support": "app-support-policyridge.html"
+ },
+ {
+  "name": "C Programming Mastery",
+  "brand": "Pointa",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/c-programming-mastery-pointa/id6840498104",
+  "googlePlay": "",
+  "support": "app-support-mastery-c-programming-pointa.html"
+ },
+ {
+  "name": "Calculus I Course",
+  "brand": "Epsilume",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/calculus-i-course-epsilume/id6835681776",
+  "googlePlay": "",
+  "support": "app-support-calculus-i-course-epsilume.html"
+ },
+ {
+  "name": "Calculus II Course",
+  "brand": "Sumlark",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/calculus-ii-course-sumlark/id6837931803",
+  "googlePlay": "",
+  "support": "app-support-calculus-ii-course-sumlark.html"
+ },
+ {
+  "name": "College Math Mastery",
+  "brand": "Sumly",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/college-math-mastery-sumly/id6840498459",
+  "googlePlay": "",
+  "support": "app-support-mastery-college-math-sumly.html"
+ },
+ {
+  "name": "College Physics Mastery",
+  "brand": "Gravi",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/college-physics-mastery-gravi/id6840499111",
+  "googlePlay": "",
+  "support": "app-support-mastery-college-physics-gravi.html"
+ },
+ {
+  "name": "Complex Analysis Mastery",
+  "brand": "Zeta",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/complex-analysis-mastery-zeta/id6840498147",
+  "googlePlay": "",
+  "support": "app-support-mastery-complex-analysis-zeta.html"
+ },
+ {
+  "name": "Computer Vision",
+  "brand": "Pixelwright",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/computer-vision-pixelwright/id6837481078",
+  "googlePlay": "",
+  "support": "app-support-pixelwright.html"
+ },
+ {
+  "name": "Control Systems Mastery",
+  "brand": "Loopa",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/control-systems-mastery-loopa/id6840497954",
+  "googlePlay": "",
+  "support": "app-support-mastery-control-systems-loopa.html"
+ },
+ {
+  "name": "Data Science Basics",
+  "brand": "Datawren",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/data-science-basics-datawren/id6837490458",
+  "googlePlay": "",
+  "support": "app-support-datawren.html"
+ },
+ {
+  "name": "Discrete Math Mastery",
+  "brand": "Graphly",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/discrete-math-mastery-graphly/id6840498866",
+  "googlePlay": "",
+  "support": "app-support-mastery-discrete-math-graphly.html"
+ },
+ {
+  "name": "Discrete Mathematics",
+  "brand": "Lemmora",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/discrete-mathematics-lemmora/id6842239603",
+  "googlePlay": "",
+  "support": "app-support-discrete-mathematics-lemmora.html"
+ },
+ {
+  "name": "Economics Math Mastery",
+  "brand": "Margin",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/economics-math-mastery-margin/id6840498734",
+  "googlePlay": "",
+  "support": "app-support-mastery-economics-math-margin.html"
+ },
+ {
+  "name": "Electricity & Magnetism",
+  "brand": "Farad",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/electricity-magnetism-farad/id6840478640",
+  "googlePlay": "",
+  "support": ""
+ },
+ {
+  "name": "Electricity Mastery",
+  "brand": "Ohmly",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/electricity-mastery-ohmly/id6840498162",
+  "googlePlay": "",
+  "support": "app-support-mastery-electricity-ohmly.html"
+ },
+ {
+  "name": "Electronics Mastery",
+  "brand": "Diodex",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/electronics-mastery-diodex/id6840498212",
+  "googlePlay": "",
+  "support": "app-support-mastery-electronics-diodex.html"
+ },
+ {
+  "name": "Intro to AI",
+  "brand": "Heurix",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/intro-to-ai-heurix/id6837476825",
+  "googlePlay": "",
+  "support": "app-support-heurix.html"
+ },
+ {
+  "name": "Language Models",
+  "brand": "Tokenloom",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/language-models-tokenloom/id6837556104",
+  "googlePlay": "",
+  "support": "app-support-tokenloom.html"
+ },
+ {
+  "name": "Linear Algebra Mastery",
+  "brand": "Eigen",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/linear-algebra-mastery-eigen/id6840498024",
+  "googlePlay": "",
+  "support": "app-support-mastery-linear-algebra-eigen.html"
+ },
+ {
+  "name": "Machine Learning",
+  "brand": "Lossmere",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/machine-learning-lossmere/id6837478203",
+  "googlePlay": "",
+  "support": "app-support-lossmere.html"
+ },
+ {
+  "name": "Materials Mastery",
+  "brand": "Stressa",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/materials-mastery-stressa/id6840498342",
+  "googlePlay": "",
+  "support": "app-support-mastery-materials-stressa.html"
+ },
+ {
+  "name": "NLP and LLMs",
+  "brand": "Tokora",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/nlp-and-llms-tokora/id6837492934",
+  "googlePlay": "",
+  "support": "app-support-tokora.html"
+ },
+ {
+  "name": "Optimization for ML",
+  "brand": "Gradvale",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/optimization-for-ml-gradvale/id6837475941",
+  "googlePlay": "",
+  "support": "app-support-gradvale.html"
+ },
+ {
+  "name": "Pipe Welding",
+  "brand": "Ivormere",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/pipe-welding-ivormere/id6843819644",
+  "googlePlay": "",
+  "support": "app-support-course-weld-pipe-welding-theory.html"
+ },
+ {
+  "name": "Probability Mastery",
+  "brand": "Chancely",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/probability-mastery-chancely/id6840498468",
+  "googlePlay": "",
+  "support": "app-support-mastery-probability-chancely.html"
+ },
+ {
+  "name": "Python Coding for AI",
+  "brand": "Pyrolo",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/python-coding-for-ai-pyrolo/id6837487033",
+  "googlePlay": "",
+  "support": "app-support-pyrolo.html"
+ },
+ {
+  "name": "Python for ML",
+  "brand": "Arrayo",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/python-for-ml-arrayo/id6837555846",
+  "googlePlay": "",
+  "support": "app-support-arrayo.html"
+ },
+ {
+  "name": "Quantum Computing",
+  "brand": "Qubane",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/quantum-computing-qubane/id6840540816",
+  "googlePlay": "",
+  "support": "app-support-quantum-computing-qubane.html"
+ },
+ {
+  "name": "RL Fundamentals",
+  "brand": "Rewardwell",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/rl-fundamentals-rewardwell/id6837479188",
+  "googlePlay": "",
+  "support": "app-support-rewardwell.html"
+ },
+ {
+  "name": "Signals Mastery",
+  "brand": "Sinca",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/signals-mastery-sinca/id6840499060",
+  "googlePlay": "",
+  "support": "app-support-mastery-signals-sinca.html"
+ },
+ {
+  "name": "Statistics Course",
+  "brand": "Sigmora",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/statistics-course-sigmora/id6835682625",
+  "googlePlay": "",
+  "support": "app-support-statistics-course-sigmora.html"
+ },
+ {
+  "name": "Statistics Mastery",
+  "brand": "Datavane",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/statistics-mastery-datavane/id6840497896",
+  "googlePlay": "",
+  "support": "app-support-mastery-statistics-datavane.html"
+ },
+ {
+  "name": "Synthetic Data",
+  "brand": "Loopmoor",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/synthetic-data-loopmoor/id6837555991",
+  "googlePlay": "",
+  "support": "app-support-loopmoor.html"
+ },
+ {
+  "name": "University Level Physics",
+  "brand": "Flux",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/university-level-physics-flux/id6840478426",
+  "googlePlay": "",
+  "support": "app-support-university-level-physics-flux.html"
+ },
+ {
+  "name": "Weld Symbols",
+  "brand": "Ketnex",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/weld-symbols-ketnex/id6843819419",
+  "googlePlay": "",
+  "support": "app-support-course-weld-weld-symbols-prints.html"
+ },
+ {
+  "name": "Analog Electronics",
+  "brand": "Biaslume",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/analog-electronics-biaslume/id6842247207",
+  "googlePlay": "",
+  "support": "app-support-analog-electronics-biaslume.html"
+ },
+ {
+  "name": "Chemical Process Design",
+  "brand": "Vexal",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/chemical-process-design-vexal/id6838232634",
+  "googlePlay": "",
+  "support": "app-support-chemical-process-design-vexal.html"
+ },
+ {
+  "name": "Circuit Analysis II",
+  "brand": "Polevane",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/circuit-analysis-ii-polevane/id6842246605",
+  "googlePlay": "",
+  "support": "app-support-circuit-analysis-ii-polevane.html"
+ },
+ {
+  "name": "Circuits & Electronics",
+  "brand": "Gatera",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/circuits-electronics-gatera/id6841306091",
+  "googlePlay": "",
+  "support": "app-support-course-eng-circuits-electronics.html"
+ },
+ {
+  "name": "Engineering Dynamics",
+  "brand": "Inertiq",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/engineering-dynamics-inertiq/id6842236543",
+  "googlePlay": "",
+  "support": "app-support-engineering-dynamics-inertiq.html"
+ },
+ {
+  "name": "Fluid Mechanics",
+  "brand": "Rivulane",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/fluid-mechanics-rivulane/id6842235737",
+  "googlePlay": "",
+  "support": "app-support-fluid-mechanics-rivulane.html"
+ },
+ {
+  "name": "Materials Mechanics",
+  "brand": "Torquill",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/materials-mechanics-torquill/id6842236611",
+  "googlePlay": "",
+  "support": "app-support-materials-mechanics-torquill.html"
+ },
+ {
+  "name": "Mechanical Behavior",
+  "brand": "Yieldora",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/mechanical-behavior-yieldora/id6838527017",
+  "googlePlay": "",
+  "support": "app-support-mechanical-behavior-yieldora.html"
+ },
+ {
+  "name": "Spacecraft Systems",
+  "brand": "Solquint",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/spacecraft-systems-solquint/id6838526497",
+  "googlePlay": "",
+  "support": "app-support-spacecraft-systems-solquint.html"
+ },
+ {
+  "name": "Thermodynamics",
+  "brand": "Cyclavane",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/thermodynamics-cyclavane/id6842235895",
+  "googlePlay": "",
+  "support": "app-support-thermodynamics-cyclavane.html"
+ },
+ {
+  "name": "Transport Phenomena",
+  "brand": "Gradivane",
+  "category": "Engineering",
+  "appStore": "https://apps.apple.com/us/app/transport-phenomena-gradivane/id6838232174",
+  "googlePlay": "",
+  "support": "app-support-transport-phenomena-gradivane.html"
+ },
+ {
+  "name": "Dentistry",
+  "brand": "Enamelume",
+  "category": "Medical",
+  "appStore": "https://apps.apple.com/us/app/dentistry-enamelume/id6832826803",
+  "googlePlay": "",
+  "support": "app-support-preventive-dentistry.html"
+ },
+ {
+  "name": "Dosage Calculation",
+  "brand": "Dosewick",
+  "category": "Medical",
+  "appStore": "https://apps.apple.com/us/app/dosage-calculation-dosewick/id6832898208",
+  "googlePlay": "",
+  "support": "app-support-nursing-med-math.html"
+ },
+ {
+  "name": "Neuroanatomy",
+  "brand": "Axonlume",
+  "category": "Medical",
+  "appStore": "https://apps.apple.com/us/app/neuroanatomy-axonlume/id6835640758",
+  "googlePlay": "",
+  "support": "app-support-axonlume.html"
+ },
+ {
+  "name": "Pharmacology",
+  "brand": "Bindwell",
+  "category": "Medical",
+  "appStore": "https://apps.apple.com/us/app/pharmacology-bindwell/id6832144498",
+  "googlePlay": "",
+  "support": "app-support-bindwell.html"
+ },
+ {
+  "name": "USMLE Step 2 CK Prep",
+  "brand": "Vignetta",
+  "category": "Medical",
+  "appStore": "https://apps.apple.com/us/app/usmle-step-2-ck-prep-vignetta/id6837455232",
+  "googlePlay": "",
+  "support": "app-support-vignetta.html"
+ },
+ {
+  "name": "AI Alignment Course",
+  "brand": "Steerwell",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/ai-alignment-course-steerwell/id6837556025",
+  "googlePlay": "",
+  "support": "app-support-steerwell.html"
+ },
+ {
+  "name": "AI Assisted Coding",
+  "brand": "Diffwren",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/ai-assisted-coding-diffwren/id6837555983",
+  "googlePlay": "",
+  "support": "app-support-diffwren.html"
+ },
+ {
+  "name": "AI Risk Management",
+  "brand": "Riskledge",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/ai-risk-management-riskledge/id6837487969",
+  "googlePlay": "",
+  "support": "app-support-riskledge.html"
+ },
+ {
+  "name": "AI at Work",
+  "brand": "Clearpilot",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/ai-at-work-clearpilot/id6837555999",
+  "googlePlay": "",
+  "support": "app-support-clearpilot.html"
+ },
+ {
+  "name": "Data Center Course",
+  "brand": "Rackmere",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/data-center-course-rackmere/id6838080300",
+  "googlePlay": "",
+  "support": "app-support-rackmere.html"
+ },
+ {
+  "name": "FE Chemical",
+  "brand": "Reactlo",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-chemical-reactlo/id6840838381",
+  "googlePlay": "",
+  "support": "reactlo/support.html"
+ },
+ {
+  "name": "FE Civil Prep",
+  "brand": "Girdlark",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-civil-prep-girdlark/id6838951076",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.fecivilgirdlark.app",
+  "support": "app-support-fe-civil-girdlark.html"
+ },
+ {
+  "name": "FE Electrical",
+  "brand": "Sparkmere",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-electrical-sparkmere/id6840838277",
+  "googlePlay": "",
+  "support": "sparkmere/support.html"
+ },
+ {
+  "name": "FE Environmental",
+  "brand": "Ecovane",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-environmental-ecovane/id6840838491",
+  "googlePlay": "",
+  "support": "ecovane/support.html"
+ },
+ {
+  "name": "FE Industrial Systems",
+  "brand": "Kaizora",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-industrial-systems-kaizora/id6840838526",
+  "googlePlay": "",
+  "support": "app-support-fe-industrial-systems-kaizora.html"
+ },
+ {
+  "name": "FE Mechanical",
+  "brand": "Torqvane",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-mechanical-torqvane/id6840838573",
+  "googlePlay": "",
+  "support": "torqvane/support.html"
+ },
+ {
+  "name": "FE Other Disciplines",
+  "brand": "Sundrel",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/fe-other-disciplines-sundrel/id6840838947",
+  "googlePlay": "",
+  "support": "sundrel/support.html"
+ },
+ {
+  "name": "PE Agricultural",
+  "brand": "Cropvane",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-agricultural-cropvane/id6840839819",
+  "googlePlay": "",
+  "support": "app-support-pe-agricultural-cropvane.html"
+ },
+ {
+  "name": "PE Architectural",
+  "brand": "Facadely",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-architectural-facadely/id6840839802",
+  "googlePlay": "",
+  "support": "facadely/support.html"
+ },
+ {
+  "name": "PE Chemical",
+  "brand": "Reactwick",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-chemical-reactwick/id6840840149",
+  "googlePlay": "",
+  "support": "reactwick/support.html"
+ },
+ {
+  "name": "PE Civil Exam Prep",
+  "brand": "Trussly",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-civil-exam-prep-trussly/id6837455340",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.trussly.app",
+  "support": "app-support-trussly.html"
+ },
+ {
+  "name": "PE Civil Geotechnical",
+  "brand": "Loamix",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-civil-geotechnical-loamix/id6840839057",
+  "googlePlay": "",
+  "support": "app-support-pe-civil-geotechnical-loamix.html"
+ },
+ {
+  "name": "PE Civil Structural",
+  "brand": "Beamwick",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-civil-structural-beamwick/id6840839231",
+  "googlePlay": "",
+  "support": "app-support-pe-civil-structural-beamwick.html"
+ },
+ {
+  "name": "PE Civil Transport",
+  "brand": "Roadmere",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-civil-transport-roadmere/id6840839341",
+  "googlePlay": "",
+  "support": "roadmere/support.html"
+ },
+ {
+  "name": "PE Control Systems",
+  "brand": "Setpointa",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-control-systems-setpointa/id6840840036",
+  "googlePlay": "",
+  "support": "setpointa/support.html"
+ },
+ {
+  "name": "PE Electrical & Computer",
+  "brand": "Bit",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-electrical-computer-bit/id6840839385",
+  "googlePlay": "",
+  "support": ""
+ },
+ {
+  "name": "PE Electrical Exam Prep",
+  "brand": "Joulz",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-electrical-exam-prep-joulz/id6837935897",
+  "googlePlay": "",
+  "support": ""
+ },
+ {
+  "name": "PE Electronics",
+  "brand": "Transwell",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-electronics-transwell/id6840839537",
+  "googlePlay": "",
+  "support": "app-support-pe-electronics-transwell.html"
+ },
+ {
+  "name": "PE Environmental",
+  "brand": "Greenvane",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-environmental-greenvane/id6840840199",
+  "googlePlay": "",
+  "support": "app-support-pe-environmental-greenvane.html"
+ },
+ {
+  "name": "PE Fire Protection",
+  "brand": "Blazewick",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-fire-protection-blazewick/id6840839902",
+  "googlePlay": "",
+  "support": "blazewick/support.html"
+ },
+ {
+  "name": "PE Industrial Systems",
+  "brand": "Kanbaro",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-industrial-systems-kanbaro/id6840840132",
+  "googlePlay": "",
+  "support": "app-support-pe-industrial-systems-kanbaro.html"
+ },
+ {
+  "name": "PE Mech Machine Design",
+  "brand": "Cogly",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-mech-machine-design-cogly/id6840839509",
+  "googlePlay": "",
+  "support": "app-support-pe-mech-machine-design-cogly.html"
+ },
+ {
+  "name": "PE Mech Thermal Fluids",
+  "brand": "Heatly",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-mech-thermal-fluids-heatly/id6840839422",
+  "googlePlay": "",
+  "support": "heatly/support.html"
+ },
+ {
+  "name": "PE Mechanical HVAC",
+  "brand": "Chillwick",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-mechanical-hvac-chillwick/id6840839541",
+  "googlePlay": "",
+  "support": "chillwick/support.html"
+ },
+ {
+  "name": "PE Metallurgical",
+  "brand": "Alloymere",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-metallurgical-alloymere/id6840840725",
+  "googlePlay": "",
+  "support": "alloymere/support.html"
+ },
+ {
+  "name": "PE Mining Minerals",
+  "brand": "Orevane",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-mining-minerals-orevane/id6840840699",
+  "googlePlay": "",
+  "support": "app-support-pe-mining-minerals-orevane.html"
+ },
+ {
+  "name": "PE Naval Architecture",
+  "brand": "Keelwyn",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-naval-architecture-keelwyn/id6840840786",
+  "googlePlay": "",
+  "support": "keelwyn/support.html"
+ },
+ {
+  "name": "PE Nuclear",
+  "brand": "Isotely",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-nuclear-isotely/id6840840814",
+  "googlePlay": "",
+  "support": "isotely/support.html"
+ },
+ {
+  "name": "PE Petroleum",
+  "brand": "Wellmere",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-petroleum-wellmere/id6840840802",
+  "googlePlay": "",
+  "support": "app-support-wellmere.html"
+ },
+ {
+  "name": "PE Structural",
+  "brand": "Loadwick",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/pe-structural-loadwick/id6840840863",
+  "googlePlay": "",
+  "support": "loadwick/support.html"
+ },
+ {
+  "name": "Prompt Engineering",
+  "brand": "Handoffly",
+  "category": "Professional & licensing",
+  "appStore": "https://apps.apple.com/us/app/prompt-engineering-handoffly/id6837555968",
+  "googlePlay": "",
+  "support": "app-support-handoffly.html"
+ }
+]
