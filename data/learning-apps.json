@@ -380,7 +380,7 @@
   "brand": "Alderyn",
   "category": "K-12",
   "appStore": "https://apps.apple.com/us/app/social-grade-12-alderyn/id6840931211",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.alderyn.app",
   "support": "app-support-social-grade-12-alderyn.html"
  },
  {
@@ -460,7 +460,7 @@
   "brand": "Jigmere",
   "category": "GCSE & A Level",
   "appStore": "https://apps.apple.com/us/app/a-level-d-t-jigmere/id6846539970",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.jigmere.app",
   "support": ""
  },
  {
@@ -580,7 +580,7 @@
   "brand": "Framequay",
   "category": "GCSE & A Level",
   "appStore": "https://apps.apple.com/us/app/a-level-media-framequay/id6846540255",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.framequay.app",
   "support": ""
  },
  {
@@ -884,7 +884,7 @@
   "brand": "Formquoin",
   "category": "IB & AP",
   "appStore": "https://apps.apple.com/us/app/ap-3-d-art-formquoin/id6846541041",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.formquoin.app",
   "support": ""
  },
  {
@@ -1348,7 +1348,7 @@
   "brand": "Kavimo",
   "category": "Exam prep",
   "appStore": "https://apps.apple.com/us/app/cuet-ug-prep-kavimo/id6846821487",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.kavimo.app",
   "support": "support-kavimo.html"
  },
  {
@@ -1388,7 +1388,7 @@
   "brand": "Novelo",
   "category": "Exam prep",
   "appStore": "https://apps.apple.com/us/app/gre-general-prep-novelo/id6846609888",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.novelo.app",
   "support": ""
  },
  {
@@ -1412,7 +1412,7 @@
   "brand": "Gusar",
   "category": "Exam prep",
   "appStore": "https://apps.apple.com/us/app/jee-advanced-prep-gusar/id6846600677",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.gusar.app",
   "support": "app-support-gusar.html"
  },
  {
@@ -1444,7 +1444,7 @@
   "brand": "Gliorwyn",
   "category": "Exam prep",
   "appStore": "https://apps.apple.com/us/app/psat-prep-gliorwyn/id6846537102",
-  "googlePlay": "",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.gliorwyn",
   "support": ""
  },
  {
