@@ -1688,6 +1688,14 @@
   "support": "app-support-duvexo.html"
  },
  {
+  "name": "International Economics",
+  "brand": "Exvia",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/international-economics-exvia/id6850884753",
+  "googlePlay": "",
+  "support": "app-support-exvia.html"
+ },
+ {
   "name": "Intro Psychology",
   "brand": "Mentavo",
   "category": "University courses",
