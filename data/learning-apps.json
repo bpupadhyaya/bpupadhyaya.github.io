@@ -1416,6 +1416,14 @@
   "support": "app-support-gusar.html"
  },
  {
+  "name": "JEE Main Prep",
+  "brand": "Metola",
+  "category": "Exam prep",
+  "appStore": "https://apps.apple.com/us/app/jee-main-prep-metola/id6846600737",
+  "googlePlay": "https://play.google.com/store/apps/details?id=com.equalinformation.metola.app",
+  "support": "app-support-metola.html"
+ },
+ {
   "name": "LSAT Prep",
   "brand": "Syllogra",
   "category": "Exam prep",
