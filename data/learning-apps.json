@@ -1928,6 +1928,22 @@
   "support": "app-support-loopmoor.html"
  },
  {
+  "name": "Theoretical Physics 1",
+  "brand": "Bimixa",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/theoretical-physics-1-bimixa/id6846579014",
+  "googlePlay": "",
+  "support": "app-support-bimixa.html"
+ },
+ {
+  "name": "Thermal Cutting",
+  "brand": "Dovwick",
+  "category": "University courses",
+  "appStore": "https://apps.apple.com/us/app/thermal-cutting-dovwick/id6843819698",
+  "googlePlay": "",
+  "support": "app-support-course-weld-thermal-cutting.html"
+ },
+ {
   "name": "University Level Physics",
   "brand": "Flux",
   "category": "University courses",
