@@ -200,6 +200,14 @@
   "support": "app-support-health-ukg-thumpkin.html"
  },
  {
+  "name": "Learning Path Finder",
+  "brand": "Ridero",
+  "category": "K-12",
+  "appStore": "https://apps.apple.com/us/app/learning-path-finder-ridero/id6846605115",
+  "googlePlay": "",
+  "support": ""
+ },
+ {
   "name": "Machine Learning Teens",
   "brand": "Datamo",
   "category": "K-12",
